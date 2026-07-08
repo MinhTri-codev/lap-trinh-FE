@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Bàn phím cơ",
+        "price": 1000000,
+        "category": "Gear"
+    },
+    {
+        "id": 2,
+        "name": "Chuột không dây",
+        "price": 500000,
+        "category": "Gear"
+    },
+    {
+        "id": 3,
+        "name": "Màn hình 24 inch",
+        "price": 3000000,
+        "category": "Monitor"
+    },
+    {
+        "id": 4,
+        "name": "Lót chuột",
+        "price": 100000,
+        "category": "Accessories"
+    }
+]
